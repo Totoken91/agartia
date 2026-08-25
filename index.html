@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGARTIA — index des dossiers</title>
+<meta name="description" content="Un cabinet de curiosités en ligne : archives déclassifiées, nutrition et sport, accélération de l'IA, ressources sur le judaïsme, Terre creuse, phénomènes non identifiés, et un tiroir de bazar. Sept dossiers, aucune cohérence.">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="AGARTIA">
+<meta property="og:description" content="Sept dossiers. Aucune cohérence. Que des vraies sources.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◉</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Elite&family=VT323&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="hub" data-teinte="amber">
+
+<!-- écran d'amorçage -->
+<div id="amorcage">
+  <pre class="amorcage__texte" aria-live="polite"></pre>
+  <button class="amorcage__passer" type="button">passer l'amorçage</button>
+</div>
+
+<header class="barre">
+  <a class="barre__marque" href="index.html">AGARTIA</a>
+  <span class="barre__espace"></span>
+  <span class="barre__etat">
+    <span class="pastille" aria-hidden="true"></span>
+    <span class="visuellement-discret">écoute&nbsp;:</span>
+    <span class="barre__horloge" data-horloge>—</span>
+    <span>depuis le signal Wow!</span>
+  </span>
+</header>
+
+<main class="enveloppe">
+
+  <section class="hero">
+    <div class="hero__tampon">index général — accès libre</div>
+    <h1 class="hero__titre" data-texte="AGARTIA">AGARTIA</h1>
+    <p class="hero__sous">
+      Un cabinet de curiosités tenu par quelqu'un qui a trop d'onglets ouverts.
+      Sept dossiers sans rapport les uns avec les autres&nbsp;: des archives d'État déclassifiées,
+      un protocole pour son propre corps, la courbe de l'IA, trois mille ans de textes,
+      un royaume souterrain qui n'existe pas, un ciel qui ne répond pas, et un tiroir de bazar.
+      <strong>Tous les liens mènent à de vraies sources.</strong>
+    </p>
+    <div class="hero__meta">
+      <span>7 dossiers</span>
+      <span><span data-compte-liens>—</span> liens</span>
+      <span>0 cookie</span>
+      <span>0 tracker</span>
+      <span>cohérence : néant</span>
+    </div>
+  </section>
+
+  <section class="tableau" aria-label="Index des dossiers">
+    <svg class="tableau__fils" id="fils" aria-hidden="true" preserveAspectRatio="none"></svg>
+    <div class="grille" id="grille"></div>
+  </section>
+
+  <section class="oracle" aria-label="Générateur de rapport">
+    <h2 class="oracle__titre">Générateur de rapport intermédiaire</h2>
+    <p class="oracle__sortie" id="oracle-sortie" aria-live="polite"></p>
+    <button class="bouton" id="oracle-bouton" type="button">◈ générer un nouveau rapport</button>
+  </section>
+
+  <footer class="pied">
+    <div class="pied__avertissement">
+      <strong>Avertissement, sincèrement.</strong>
+      Ce site est un annuaire personnel et une blague sérieuse. Les dossiers « Agartha » et
+      « Contact » traitent de mythologie, de folklore et de phénomènes non expliqués&nbsp;:
+      rien là-dedans n'est établi, et c'est signalé sur chaque page. Partout ailleurs,
+      les liens pointent vers des institutions, des archives officielles, des bibliothèques
+      et de la littérature scientifique. <strong>Vérifiez toujours la source primaire</strong> —
+      y compris celles listées ici.
+    </div>
+    <div>
+      Aucun compte, aucune analytique, aucun stockage. Juste du HTML.
+      <br>Indice&nbsp;: ↑↑↓↓←→←→ B A
+    </div>
+  </footer>
+
+</main>
+
+<div class="transmissions" aria-hidden="true">
+  <span class="transmissions__etiquette">transmissions</span>
+  <div class="transmissions__fenetre"><div class="transmissions__piste" id="piste"></div></div>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
